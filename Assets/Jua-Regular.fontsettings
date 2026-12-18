@@ -8,7 +8,7 @@ Font:
   m_PrefabAsset: {fileID: 0}
   m_Name: Jua-Regular
   serializedVersion: 5
-  m_LineSpacing: 32
+  m_LineSpacing: 16
   m_DefaultMaterial: {fileID: 2100000, guid: be29d077e2dc1db47887280965232ba5, type: 2}
   m_FontSize: 16
   m_Texture: {fileID: 2800000, guid: 243a777c315bdcb40b6aa1523b4c1efd, type: 3}
